@@ -62,6 +62,13 @@ The Graph is quite good and productive.
 Through the analysis, It states that sales of car is depending on inflation/deflation in the country, also it depends on the diesel model cars provided by the car producing companies.
 
 **Causes of Error in Model**
+-The one year 2009, where our model is showing a large difference in our predicted data
+
+-Possible causes of error for that year:
+ -There is a deflation during 2009, which can be cause of less car sales in that year.
+
+![Filtered data](https://github.com/ujjwalanand1997/Sales-predicting-model/blob/master/Analysis%20Images/error1.png?raw=true)
+![Filtered data](https://github.com/ujjwalanand1997/Sales-predicting-model/blob/master/Analysis%20Images/error2.png?raw=true)
 
 
 ### Prerequisites
