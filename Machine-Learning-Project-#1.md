@@ -48,6 +48,14 @@ The Decrease may be seen due to coming of different concept cars like cars runni
 
 ![Filtered data](https://github.com/ujjwalanand1997/Sales-predicting-model/blob/master/Analysis%20Images/diesel_sale.png?raw=true)
 
+## MODEL
+
+**Multiple linear regression** model is used to evaluate the datasets. Year, Inflation/Deflation, Diesel model sold as the independent variables and Total car sold as the dependent variable.
+
+The model is quite efficient also as it shows the efficiency greater than 75%(r2 value is 0.791).
+
+![Filtered data](?raw=true)
+
 ### Prerequisites
 
 
