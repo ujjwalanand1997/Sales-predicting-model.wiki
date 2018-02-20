@@ -54,7 +54,15 @@ The Decrease may be seen due to coming of different concept cars like cars runni
 
 The model is quite efficient also as it shows the efficiency greater than 75%(r2 value is 0.791).
 
-![Filtered data](?raw=true)
+**ANALYSIS**
+The Graph is quite good and productive.
+
+![Filtered data](https://github.com/ujjwalanand1997/Sales-predicting-model/blob/master/Analysis%20Images/Analysed.png?raw=true)
+
+Through the analysis, It states that sales of car is depending on inflation/deflation in the country, also it depends on the diesel model cars provided by the car producing companies.
+
+**Causes of Error in Model**
+
 
 ### Prerequisites
 
@@ -68,17 +76,12 @@ The model is quite efficient also as it shows the efficiency greater than 75%(r2
 
 ## Authors
 
-* **Ujjwal Anand** - *Includes coding* - [linkedin profile](https://www.linkedin.com/in/ujjwal-anand-653623151/)
+* **Ujjwal Anand** - *Includes coding as well as Data Management* - [linkedin profile](https://www.linkedin.com/in/ujjwal-anand-653623151/)
 * **Abhishek Kumar** - *Includes coding* -
-* **Ujjwal Gupta** - *Data Management* -
-
-## License
-
-This project is free to use and grow without any limitation.
 
 ## Acknowledgments
 
-* This whole idea was made by a friend during a trip.. So thanks to him.
+* This whole Model is made to get the concepts of Data Analysis.
 * I got much help from google.
-* Thanks to [Udacity.com](Udacity) to give such a handfull of tutorials free to use and learn.
+* Thanks to [Udemy.com](Udemy) to give such a handfull of tutorials free to use and learn.
 
