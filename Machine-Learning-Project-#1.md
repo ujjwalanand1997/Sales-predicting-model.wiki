@@ -40,6 +40,14 @@ Other than these years Norway’s market is quite mild a consistent.
 
 ![Inflation](https://github.com/ujjwalanand1997/Sales-predicting-model/blob/master/Analysis%20Images/inflation_bar.png?raw=true)
 
+## Diesel Cars in Total cars sold
+
+As We can see that Diesel Cars contribute a major share in Total car sold per year, but there from 2012 we are seeing a decrease in diesel model cars sold. 
+
+The Decrease may be seen due to coming of different concept cars like cars running in battery or there may be a cause that diesel models make more pollution.
+
+![Filtered data](https://github.com/ujjwalanand1997/Sales-predicting-model/blob/master/Analysis%20Images/diesel_sale.png?raw=true)
+
 ### Prerequisites
 
 
